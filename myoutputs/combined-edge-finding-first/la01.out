@@ -1,0 +1,5879 @@
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2841
+%%%mzn-stat: nodes=97
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=97
+%%%mzn-stat: solveTime=0.0022509
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=1138
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2841
+% time elapsed: 0.30 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2840
+%%%mzn-stat: nodes=379
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=283
+%%%mzn-stat: solveTime=0.007378
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=3114
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2840
+% time elapsed: 0.31 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2831
+%%%mzn-stat: nodes=631
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=283
+%%%mzn-stat: solveTime=0.01304
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=4982
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2831
+% time elapsed: 0.32 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2829
+%%%mzn-stat: nodes=861
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=283
+%%%mzn-stat: solveTime=0.0173701
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=6859
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2829
+% time elapsed: 0.32 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2800
+%%%mzn-stat: nodes=1152
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0218555
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=8760
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2800
+% time elapsed: 0.33 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2762
+%%%mzn-stat: nodes=1418
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0265246
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=10682
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2762
+% time elapsed: 0.33 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2761
+%%%mzn-stat: nodes=1662
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0310485
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=12504
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2761
+% time elapsed: 0.34 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2760
+%%%mzn-stat: nodes=1917
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0352246
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=14249
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2760
+% time elapsed: 0.34 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2759
+%%%mzn-stat: nodes=2196
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0400118
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=16210
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2759
+% time elapsed: 0.35 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2667
+%%%mzn-stat: nodes=2485
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0449241
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=18342
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2667
+% time elapsed: 0.35 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2655
+%%%mzn-stat: nodes=2753
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0497008
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=0
+%%%mzn-stat: propagations=20391
+%%%mzn-stat: nogoods=0
+%%%mzn-stat: averageConflictSize=0
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=0
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=0
+%%%mzn-stat-end
+t_end = 2655
+% time elapsed: 0.36 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2594
+%%%mzn-stat: nodes=3035
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0550073
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=22594
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2594
+% time elapsed: 0.36 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2480
+%%%mzn-stat: nodes=3310
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0600068
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=24857
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2480
+% time elapsed: 0.37 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2389
+%%%mzn-stat: nodes=3546
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0646649
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=26853
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2389
+% time elapsed: 0.37 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2378
+%%%mzn-stat: nodes=3820
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0696252
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=28952
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2378
+% time elapsed: 0.38 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2371
+%%%mzn-stat: nodes=4093
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0749631
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=30999
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2371
+% time elapsed: 0.38 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2358
+%%%mzn-stat: nodes=4366
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0799535
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=33172
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2358
+% time elapsed: 0.39 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2220
+%%%mzn-stat: nodes=4631
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0847233
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=35237
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2220
+% time elapsed: 0.39 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2219
+%%%mzn-stat: nodes=4859
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0894968
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=37252
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2219
+% time elapsed: 0.40 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2218
+%%%mzn-stat: nodes=5130
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0944198
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=39329
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2218
+% time elapsed: 0.40 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2215
+%%%mzn-stat: nodes=5408
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.0995615
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=41486
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2215
+% time elapsed: 0.41 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2210
+%%%mzn-stat: nodes=5683
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.1054364
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=43561
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2210
+% time elapsed: 0.42 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2208
+%%%mzn-stat: nodes=5876
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=292
+%%%mzn-stat: solveTime=0.1102899
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=45308
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2208
+% time elapsed: 0.42 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2205
+%%%mzn-stat: nodes=6175
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.115811
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=47695
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2205
+% time elapsed: 0.43 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2193
+%%%mzn-stat: nodes=6425
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1224526
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=49598
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2193
+% time elapsed: 0.43 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2182
+%%%mzn-stat: nodes=6664
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1281694
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=51590
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2182
+% time elapsed: 0.44 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2162
+%%%mzn-stat: nodes=6941
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1334289
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=53860
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2162
+% time elapsed: 0.45 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2121
+%%%mzn-stat: nodes=7188
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1380529
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=55863
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2121
+% time elapsed: 0.45 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2120
+%%%mzn-stat: nodes=7448
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1425534
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=57730
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2120
+% time elapsed: 0.46 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2119
+%%%mzn-stat: nodes=7708
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1477787
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=59838
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2119
+% time elapsed: 0.46 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=2039
+%%%mzn-stat: nodes=7975
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1525571
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=61852
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 2039
+% time elapsed: 0.47 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1857
+%%%mzn-stat: nodes=8244
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1574551
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=64005
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1857
+% time elapsed: 0.47 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1854
+%%%mzn-stat: nodes=8517
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.162669
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=66104
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1854
+% time elapsed: 0.48 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1834
+%%%mzn-stat: nodes=8764
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1677189
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=68100
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1834
+% time elapsed: 0.48 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1819
+%%%mzn-stat: nodes=8994
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1723334
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=70111
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1819
+% time elapsed: 0.49 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1801
+%%%mzn-stat: nodes=9242
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.176963
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=72076
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1801
+% time elapsed: 0.49 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1767
+%%%mzn-stat: nodes=9529
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1827821
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=74321
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1767
+% time elapsed: 0.50 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1766
+%%%mzn-stat: nodes=9714
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1870914
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=76084
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1766
+% time elapsed: 0.50 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1740
+%%%mzn-stat: nodes=9924
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1917671
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=77948
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1740
+% time elapsed: 0.51 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1739
+%%%mzn-stat: nodes=10148
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.1965043
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=79769
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1739
+% time elapsed: 0.51 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1501
+%%%mzn-stat: nodes=10401
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2022105
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=81991
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1501
+% time elapsed: 0.52 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1500
+%%%mzn-stat: nodes=10658
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2074872
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=83989
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1500
+% time elapsed: 0.53 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1499
+%%%mzn-stat: nodes=10895
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2125663
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=85862
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1499
+% time elapsed: 0.53 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1497
+%%%mzn-stat: nodes=11171
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2182232
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=1
+%%%mzn-stat: propagations=87944
+%%%mzn-stat: nogoods=1
+%%%mzn-stat: averageConflictSize=8
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=8
+%%%mzn-stat-end
+t_end = 1497
+% time elapsed: 0.54 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1471
+%%%mzn-stat: nodes=11429
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2236893
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=90017
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1471
+% time elapsed: 0.54 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1470
+%%%mzn-stat: nodes=11702
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2298711
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=92137
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1470
+% time elapsed: 0.55 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1469
+%%%mzn-stat: nodes=11975
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2353009
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=94078
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1469
+% time elapsed: 0.56 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1428
+%%%mzn-stat: nodes=12214
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2405625
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=96039
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1428
+% time elapsed: 0.56 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1427
+%%%mzn-stat: nodes=12493
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.248421
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=98023
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1427
+% time elapsed: 0.57 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1422
+%%%mzn-stat: nodes=12767
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2552499
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=100056
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1422
+% time elapsed: 0.58 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1375
+%%%mzn-stat: nodes=13024
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2604174
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=101925
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1375
+% time elapsed: 0.58 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1374
+%%%mzn-stat: nodes=13268
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.265524
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=103797
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1374
+% time elapsed: 0.59 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1373
+%%%mzn-stat: nodes=13511
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2705401
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=105754
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1373
+% time elapsed: 0.60 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1372
+%%%mzn-stat: nodes=13782
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.276364
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=107814
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1372
+% time elapsed: 0.60 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1371
+%%%mzn-stat: nodes=14024
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2817838
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=109865
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1371
+% time elapsed: 0.61 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1370
+%%%mzn-stat: nodes=14288
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2871683
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=111766
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1370
+% time elapsed: 0.61 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1366
+%%%mzn-stat: nodes=14564
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2926036
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=113752
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1366
+% time elapsed: 0.62 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1363
+%%%mzn-stat: nodes=14806
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.2979287
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=115694
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1363
+% time elapsed: 0.63 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1355
+%%%mzn-stat: nodes=15083
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3037449
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=117748
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1355
+% time elapsed: 0.63 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1293
+%%%mzn-stat: nodes=15357
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3096666
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=119807
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1293
+% time elapsed: 0.64 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1196
+%%%mzn-stat: nodes=15584
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3148638
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=2
+%%%mzn-stat: propagations=121794
+%%%mzn-stat: nogoods=2
+%%%mzn-stat: averageConflictSize=8.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.5
+%%%mzn-stat-end
+t_end = 1196
+% time elapsed: 0.64 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1195
+%%%mzn-stat: nodes=15831
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3213058
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=123756
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1195
+% time elapsed: 0.65 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1181
+%%%mzn-stat: nodes=16078
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3261681
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=125714
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1181
+% time elapsed: 0.66 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1180
+%%%mzn-stat: nodes=16330
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3304595
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=127587
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1180
+% time elapsed: 0.66 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1179
+%%%mzn-stat: nodes=16524
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3347876
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=129165
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1179
+% time elapsed: 0.67 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1178
+%%%mzn-stat: nodes=16742
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3397449
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=131031
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1178
+% time elapsed: 0.67 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1177
+%%%mzn-stat: nodes=16993
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3443957
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=133007
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1177
+% time elapsed: 0.68 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1175
+%%%mzn-stat: nodes=17217
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3498396
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=134862
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1175
+% time elapsed: 0.68 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1161
+%%%mzn-stat: nodes=17436
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3547554
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=136762
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1161
+% time elapsed: 0.69 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1160
+%%%mzn-stat: nodes=17642
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3587322
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=138487
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1160
+% time elapsed: 0.69 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1155
+%%%mzn-stat: nodes=17888
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3639478
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=140469
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1155
+% time elapsed: 0.70 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1112
+%%%mzn-stat: nodes=18124
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3688282
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=142362
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1112
+% time elapsed: 0.70 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1111
+%%%mzn-stat: nodes=18350
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3735943
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=3
+%%%mzn-stat: propagations=144271
+%%%mzn-stat: nogoods=3
+%%%mzn-stat: averageConflictSize=7.666666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.333333333333333
+%%%mzn-stat-end
+t_end = 1111
+% time elapsed: 0.71 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1109
+%%%mzn-stat: nodes=18595
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3790817
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=4
+%%%mzn-stat: propagations=146356
+%%%mzn-stat: nogoods=4
+%%%mzn-stat: averageConflictSize=6.75
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=4.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=4.75
+%%%mzn-stat-end
+t_end = 1109
+% time elapsed: 0.71 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1100
+%%%mzn-stat: nodes=18821
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3838113
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=4
+%%%mzn-stat: propagations=148186
+%%%mzn-stat: nogoods=4
+%%%mzn-stat: averageConflictSize=6.75
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=4.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=4.75
+%%%mzn-stat-end
+t_end = 1100
+% time elapsed: 0.72 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1099
+%%%mzn-stat: nodes=19051
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3892613
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=5
+%%%mzn-stat: propagations=150157
+%%%mzn-stat: nogoods=5
+%%%mzn-stat: averageConflictSize=6.2
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1099
+% time elapsed: 0.72 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1098
+%%%mzn-stat: nodes=19278
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3942741
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=5
+%%%mzn-stat: propagations=151949
+%%%mzn-stat: nogoods=5
+%%%mzn-stat: averageConflictSize=6.2
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1098
+% time elapsed: 0.73 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1097
+%%%mzn-stat: nodes=19501
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.3999474
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=5
+%%%mzn-stat: propagations=153772
+%%%mzn-stat: nogoods=5
+%%%mzn-stat: averageConflictSize=6.2
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1097
+% time elapsed: 0.74 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1096
+%%%mzn-stat: nodes=19716
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4048242
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=5
+%%%mzn-stat: propagations=155486
+%%%mzn-stat: nogoods=5
+%%%mzn-stat: averageConflictSize=6.2
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1096
+% time elapsed: 0.74 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1095
+%%%mzn-stat: nodes=19941
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4111839
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=5
+%%%mzn-stat: propagations=157469
+%%%mzn-stat: nogoods=5
+%%%mzn-stat: averageConflictSize=6.2
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1095
+% time elapsed: 0.75 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1094
+%%%mzn-stat: nodes=20146
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4165228
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=5
+%%%mzn-stat: propagations=159329
+%%%mzn-stat: nogoods=5
+%%%mzn-stat: averageConflictSize=6.2
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1094
+% time elapsed: 0.75 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1093
+%%%mzn-stat: nodes=20414
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4231155
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=161773
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1093
+% time elapsed: 0.76 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1088
+%%%mzn-stat: nodes=20633
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4287438
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=163796
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1088
+% time elapsed: 0.77 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1087
+%%%mzn-stat: nodes=20851
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4338621
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=165653
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1087
+% time elapsed: 0.77 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1085
+%%%mzn-stat: nodes=21047
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4389873
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=167371
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1085
+% time elapsed: 0.78 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1084
+%%%mzn-stat: nodes=21286
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4444458
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=169245
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1084
+% time elapsed: 0.78 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1083
+%%%mzn-stat: nodes=21508
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4498872
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=171170
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1083
+% time elapsed: 0.79 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1080
+%%%mzn-stat: nodes=21763
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4571224
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=173151
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1080
+% time elapsed: 0.80 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1075
+%%%mzn-stat: nodes=22004
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4636726
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=175062
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1075
+% time elapsed: 0.81 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1021
+%%%mzn-stat: nodes=22234
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.468937
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=177025
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1021
+% time elapsed: 0.81 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1020
+%%%mzn-stat: nodes=22453
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4746072
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=178846
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1020
+% time elapsed: 0.82 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1017
+%%%mzn-stat: nodes=22662
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4794576
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=180715
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1017
+% time elapsed: 0.82 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1011
+%%%mzn-stat: nodes=22880
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4843381
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=182519
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1011
+% time elapsed: 0.83 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1010
+%%%mzn-stat: nodes=23120
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4898212
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=184445
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1010
+% time elapsed: 0.84 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1009
+%%%mzn-stat: nodes=23319
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4942939
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=186171
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1009
+% time elapsed: 0.84 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1008
+%%%mzn-stat: nodes=23526
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.4984608
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=187806
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1008
+% time elapsed: 0.85 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=1004
+%%%mzn-stat: nodes=23736
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5038033
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=189507
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 1004
+% time elapsed: 0.85 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=998
+%%%mzn-stat: nodes=23966
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5081884
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=6
+%%%mzn-stat: propagations=191268
+%%%mzn-stat: nogoods=6
+%%%mzn-stat: averageConflictSize=6.166666666666667
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.166666666666667
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5
+%%%mzn-stat-end
+t_end = 998
+% time elapsed: 0.86 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=994
+%%%mzn-stat: nodes=24192
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5126487
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=7
+%%%mzn-stat: propagations=193163
+%%%mzn-stat: nogoods=7
+%%%mzn-stat: averageConflictSize=6.714285714285714
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.857142857142857
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.571428571428571
+%%%mzn-stat-end
+t_end = 994
+% time elapsed: 0.86 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=993
+%%%mzn-stat: nodes=24432
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5179263
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=7
+%%%mzn-stat: propagations=195092
+%%%mzn-stat: nogoods=7
+%%%mzn-stat: averageConflictSize=6.714285714285714
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.857142857142857
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.571428571428571
+%%%mzn-stat-end
+t_end = 993
+% time elapsed: 0.87 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=992
+%%%mzn-stat: nodes=24632
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5221642
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=7
+%%%mzn-stat: propagations=196826
+%%%mzn-stat: nogoods=7
+%%%mzn-stat: averageConflictSize=6.714285714285714
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.857142857142857
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.571428571428571
+%%%mzn-stat-end
+t_end = 992
+% time elapsed: 0.87 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=991
+%%%mzn-stat: nodes=24849
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5260834
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=7
+%%%mzn-stat: propagations=198544
+%%%mzn-stat: nogoods=7
+%%%mzn-stat: averageConflictSize=6.714285714285714
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.857142857142857
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.571428571428571
+%%%mzn-stat-end
+t_end = 991
+% time elapsed: 0.88 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=989
+%%%mzn-stat: nodes=25096
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5315556
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=7
+%%%mzn-stat: propagations=200476
+%%%mzn-stat: nogoods=7
+%%%mzn-stat: averageConflictSize=6.714285714285714
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.857142857142857
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.571428571428571
+%%%mzn-stat-end
+t_end = 989
+% time elapsed: 0.88 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=957
+%%%mzn-stat: nodes=25267
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5358535
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=7
+%%%mzn-stat: propagations=202364
+%%%mzn-stat: nogoods=7
+%%%mzn-stat: averageConflictSize=6.714285714285714
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.857142857142857
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.571428571428571
+%%%mzn-stat-end
+t_end = 957
+% time elapsed: 0.89 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=956
+%%%mzn-stat: nodes=25471
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5399503
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=7
+%%%mzn-stat: propagations=204039
+%%%mzn-stat: nogoods=7
+%%%mzn-stat: averageConflictSize=6.714285714285714
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=5.857142857142857
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=5.571428571428571
+%%%mzn-stat-end
+t_end = 956
+% time elapsed: 0.89 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=954
+%%%mzn-stat: nodes=25659
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5448652
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=205840
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 954
+% time elapsed: 0.90 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=953
+%%%mzn-stat: nodes=25840
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5495513
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=207600
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 953
+% time elapsed: 0.90 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=952
+%%%mzn-stat: nodes=26039
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5539431
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=209386
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 952
+% time elapsed: 0.91 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=951
+%%%mzn-stat: nodes=26236
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5581615
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=211107
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 951
+% time elapsed: 0.91 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=950
+%%%mzn-stat: nodes=26449
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5630413
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=212931
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 950
+% time elapsed: 0.92 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=946
+%%%mzn-stat: nodes=26645
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5676427
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=214805
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 946
+% time elapsed: 0.92 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=945
+%%%mzn-stat: nodes=26843
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5719064
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=216501
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 945
+% time elapsed: 0.93 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=944
+%%%mzn-stat: nodes=27025
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.576741
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=218229
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 944
+% time elapsed: 0.93 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=943
+%%%mzn-stat: nodes=27194
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5809247
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=219830
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 943
+% time elapsed: 0.94 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=940
+%%%mzn-stat: nodes=27399
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5848897
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=221617
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 940
+% time elapsed: 0.94 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=939
+%%%mzn-stat: nodes=27601
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.58877
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=223269
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 939
+% time elapsed: 0.94 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=938
+%%%mzn-stat: nodes=27786
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5935156
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=225027
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 938
+% time elapsed: 0.95 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=937
+%%%mzn-stat: nodes=27960
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.5977931
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=226683
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 937
+% time elapsed: 0.95 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=936
+%%%mzn-stat: nodes=28133
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6014485
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=228235
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 936
+% time elapsed: 0.96 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=935
+%%%mzn-stat: nodes=28353
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6057011
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=229999
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 935
+% time elapsed: 0.96 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=934
+%%%mzn-stat: nodes=28561
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6101624
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=231856
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 934
+% time elapsed: 0.97 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=923
+%%%mzn-stat: nodes=28743
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.614036
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=8
+%%%mzn-stat: propagations=233553
+%%%mzn-stat: nogoods=8
+%%%mzn-stat: averageConflictSize=6.125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=6.75
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 923
+% time elapsed: 0.97 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=922
+%%%mzn-stat: nodes=28933
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6183732
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=235287
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 922
+% time elapsed: 0.98 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=921
+%%%mzn-stat: nodes=29102
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6224158
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=236812
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 921
+% time elapsed: 0.98 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=920
+%%%mzn-stat: nodes=29302
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6268539
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=238474
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 920
+% time elapsed: 0.99 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=919
+%%%mzn-stat: nodes=29509
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.630919
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=240213
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 919
+% time elapsed: 0.99 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=918
+%%%mzn-stat: nodes=29698
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6348459
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=241863
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 918
+% time elapsed: 0.99 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=917
+%%%mzn-stat: nodes=29896
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6395338
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=243597
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 917
+% time elapsed: 1.00 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=916
+%%%mzn-stat: nodes=30096
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6436739
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=245311
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 916
+% time elapsed: 1.00 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=915
+%%%mzn-stat: nodes=30281
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6476958
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=246960
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 915
+% time elapsed: 1.01 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=914
+%%%mzn-stat: nodes=30471
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.651775
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=248575
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 914
+% time elapsed: 1.01 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=913
+%%%mzn-stat: nodes=30668
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6561187
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=250295
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 913
+% time elapsed: 1.02 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=911
+%%%mzn-stat: nodes=30855
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6603739
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=251991
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 911
+% time elapsed: 1.02 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=910
+%%%mzn-stat: nodes=31080
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6649409
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=9
+%%%mzn-stat: propagations=253892
+%%%mzn-stat: nogoods=9
+%%%mzn-stat: averageConflictSize=6.111111111111111
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.666666666666667
+%%%mzn-stat-end
+t_end = 910
+% time elapsed: 1.03 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=905
+%%%mzn-stat: nodes=31291
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6696405
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=255781
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 905
+% time elapsed: 1.03 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=904
+%%%mzn-stat: nodes=31507
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.674362
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=257577
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 904
+% time elapsed: 1.04 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=903
+%%%mzn-stat: nodes=31674
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6784913
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=259225
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 903
+% time elapsed: 1.04 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=895
+%%%mzn-stat: nodes=31896
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6842015
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=261162
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 895
+% time elapsed: 1.05 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=894
+%%%mzn-stat: nodes=32092
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6888556
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=262954
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 894
+% time elapsed: 1.05 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=889
+%%%mzn-stat: nodes=32280
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6933458
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=264725
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 889
+% time elapsed: 1.06 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=888
+%%%mzn-stat: nodes=32475
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.6977663
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=266375
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 888
+% time elapsed: 1.06 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=887
+%%%mzn-stat: nodes=32698
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7025288
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=268220
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 887
+% time elapsed: 1.07 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=884
+%%%mzn-stat: nodes=32887
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7069202
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=270000
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 884
+% time elapsed: 1.07 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=882
+%%%mzn-stat: nodes=33052
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7107765
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=271588
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 882
+% time elapsed: 1.08 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=881
+%%%mzn-stat: nodes=33238
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.715364
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=273257
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 881
+% time elapsed: 1.08 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=880
+%%%mzn-stat: nodes=33433
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7197982
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=274957
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 880
+% time elapsed: 1.09 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=879
+%%%mzn-stat: nodes=33627
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7247779
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=276622
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 879
+% time elapsed: 1.09 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=878
+%%%mzn-stat: nodes=33814
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7301259
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=278298
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 878
+% time elapsed: 1.10 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=877
+%%%mzn-stat: nodes=34010
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7347798
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=280127
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 877
+% time elapsed: 1.10 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=876
+%%%mzn-stat: nodes=34187
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7389832
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=281933
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 876
+% time elapsed: 1.11 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=875
+%%%mzn-stat: nodes=34360
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7444949
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=10
+%%%mzn-stat: propagations=283585
+%%%mzn-stat: nogoods=10
+%%%mzn-stat: averageConflictSize=6.5
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.2
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7
+%%%mzn-stat-end
+t_end = 875
+% time elapsed: 1.11 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=874
+%%%mzn-stat: nodes=34565
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7492539
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=285432
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 874
+% time elapsed: 1.12 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=872
+%%%mzn-stat: nodes=34742
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7530319
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=287062
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 872
+% time elapsed: 1.12 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=871
+%%%mzn-stat: nodes=34913
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7572966
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=288712
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 871
+% time elapsed: 1.13 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=870
+%%%mzn-stat: nodes=35136
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7626815
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=290513
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 870
+% time elapsed: 1.13 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=869
+%%%mzn-stat: nodes=35343
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7675516
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=292480
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 869
+% time elapsed: 1.14 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=864
+%%%mzn-stat: nodes=35547
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7719129
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=294262
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 864
+% time elapsed: 1.14 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=860
+%%%mzn-stat: nodes=35763
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.777725
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=296222
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 860
+% time elapsed: 1.15 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=850
+%%%mzn-stat: nodes=35986
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7825941
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=298101
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 850
+% time elapsed: 1.16 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=849
+%%%mzn-stat: nodes=36187
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7880806
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=300082
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 849
+% time elapsed: 1.16 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=847
+%%%mzn-stat: nodes=36366
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7926343
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=301750
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 847
+% time elapsed: 1.17 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=846
+%%%mzn-stat: nodes=36589
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.7974895
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=303689
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 846
+% time elapsed: 1.17 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=840
+%%%mzn-stat: nodes=36786
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8020144
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=305535
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 840
+% time elapsed: 1.18 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=839
+%%%mzn-stat: nodes=36952
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8069842
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=307267
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 839
+% time elapsed: 1.18 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=838
+%%%mzn-stat: nodes=37122
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.81048
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=308791
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 838
+% time elapsed: 1.19 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=837
+%%%mzn-stat: nodes=37303
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8145503
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=310543
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 837
+% time elapsed: 1.19 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=836
+%%%mzn-stat: nodes=37468
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8184238
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=312053
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 836
+% time elapsed: 1.20 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=835
+%%%mzn-stat: nodes=37672
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8228192
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=313780
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 835
+% time elapsed: 1.20 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=834
+%%%mzn-stat: nodes=37846
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8273006
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=315471
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 834
+% time elapsed: 1.20 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=833
+%%%mzn-stat: nodes=38027
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8320201
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=317192
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 833
+% time elapsed: 1.21 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=832
+%%%mzn-stat: nodes=38225
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8374235
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=318940
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 832
+% time elapsed: 1.22 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=831
+%%%mzn-stat: nodes=38413
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8418929
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=320555
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 831
+% time elapsed: 1.22 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=829
+%%%mzn-stat: nodes=38611
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8472392
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=322434
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 829
+% time elapsed: 1.23 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=828
+%%%mzn-stat: nodes=38784
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8522746
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=324028
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 828
+% time elapsed: 1.23 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=827
+%%%mzn-stat: nodes=38968
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8569948
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=325727
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 827
+% time elapsed: 1.24 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=826
+%%%mzn-stat: nodes=39154
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8614691
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=327435
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 826
+% time elapsed: 1.24 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=825
+%%%mzn-stat: nodes=39342
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8669972
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=329165
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 825
+% time elapsed: 1.25 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=823
+%%%mzn-stat: nodes=39535
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8714819
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=11
+%%%mzn-stat: propagations=330851
+%%%mzn-stat: nogoods=11
+%%%mzn-stat: averageConflictSize=6.454545454545454
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.363636363636363
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.7272727272727275
+%%%mzn-stat-end
+t_end = 823
+% time elapsed: 1.25 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=821
+%%%mzn-stat: nodes=39764
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8768852
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=332941
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 821
+% time elapsed: 1.26 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=820
+%%%mzn-stat: nodes=39972
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8818784
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=334741
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 820
+% time elapsed: 1.26 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=817
+%%%mzn-stat: nodes=40160
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8867266
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=336558
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 817
+% time elapsed: 1.27 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=816
+%%%mzn-stat: nodes=40351
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8913627
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=338314
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 816
+% time elapsed: 1.27 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=815
+%%%mzn-stat: nodes=40538
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.8966085
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=339904
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 815
+% time elapsed: 1.28 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=814
+%%%mzn-stat: nodes=40712
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9009867
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=341567
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 814
+% time elapsed: 1.29 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=813
+%%%mzn-stat: nodes=40861
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9049949
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=343112
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 813
+% time elapsed: 1.29 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=812
+%%%mzn-stat: nodes=41041
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9092238
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=344765
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 812
+% time elapsed: 1.29 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=811
+%%%mzn-stat: nodes=41235
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9141213
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=346480
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 811
+% time elapsed: 1.30 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=810
+%%%mzn-stat: nodes=41410
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.918384
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=348159
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 810
+% time elapsed: 1.30 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=809
+%%%mzn-stat: nodes=41573
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9227344
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=349790
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 809
+% time elapsed: 1.31 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=808
+%%%mzn-stat: nodes=41753
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9276215
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=351503
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 808
+% time elapsed: 1.31 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=807
+%%%mzn-stat: nodes=41946
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9321961
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=353213
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 807
+% time elapsed: 1.32 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=806
+%%%mzn-stat: nodes=42149
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9369849
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=354916
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 806
+% time elapsed: 1.32 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=805
+%%%mzn-stat: nodes=42316
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9421167
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=356602
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 805
+% time elapsed: 1.33 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=803
+%%%mzn-stat: nodes=42499
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9467496
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=358359
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 803
+% time elapsed: 1.34 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=802
+%%%mzn-stat: nodes=42688
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.951402
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=360074
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 802
+% time elapsed: 1.34 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=801
+%%%mzn-stat: nodes=42885
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9564388
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=361833
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 801
+% time elapsed: 1.35 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=800
+%%%mzn-stat: nodes=43058
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9611502
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=363552
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 800
+% time elapsed: 1.35 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=799
+%%%mzn-stat: nodes=43254
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9659411
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=365289
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 799
+% time elapsed: 1.36 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=798
+%%%mzn-stat: nodes=43428
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9706449
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=367002
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 798
+% time elapsed: 1.36 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=797
+%%%mzn-stat: nodes=43602
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9751569
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=368654
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 797
+% time elapsed: 1.37 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=796
+%%%mzn-stat: nodes=43770
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9796747
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=370385
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 796
+% time elapsed: 1.37 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=793
+%%%mzn-stat: nodes=43941
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9846093
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=372108
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 793
+% time elapsed: 1.38 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=792
+%%%mzn-stat: nodes=44095
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9890539
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=373585
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 792
+% time elapsed: 1.38 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=784
+%%%mzn-stat: nodes=44251
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9932163
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=375188
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 784
+% time elapsed: 1.39 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=783
+%%%mzn-stat: nodes=44456
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=0.9972741
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=376880
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 783
+% time elapsed: 1.39 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=781
+%%%mzn-stat: nodes=44628
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0016197
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=378615
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 781
+% time elapsed: 1.40 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=779
+%%%mzn-stat: nodes=44781
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0053117
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=380143
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 779
+% time elapsed: 1.40 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=778
+%%%mzn-stat: nodes=44954
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0089802
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=381706
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 778
+% time elapsed: 1.40 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=777
+%%%mzn-stat: nodes=45091
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0125249
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=383174
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 777
+% time elapsed: 1.41 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=776
+%%%mzn-stat: nodes=45256
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0164751
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=384734
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 776
+% time elapsed: 1.41 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=775
+%%%mzn-stat: nodes=45408
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0206613
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=386181
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 775
+% time elapsed: 1.42 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=774
+%%%mzn-stat: nodes=45552
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0245225
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=387630
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 774
+% time elapsed: 1.42 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=773
+%%%mzn-stat: nodes=45710
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0286652
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=389109
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 773
+% time elapsed: 1.43 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=772
+%%%mzn-stat: nodes=45862
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0338276
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=390560
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 772
+% time elapsed: 1.43 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=770
+%%%mzn-stat: nodes=46023
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0384608
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=392200
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 770
+% time elapsed: 1.44 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=768
+%%%mzn-stat: nodes=46179
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0423926
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=393705
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 768
+% time elapsed: 1.44 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=767
+%%%mzn-stat: nodes=46345
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.047982
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=395219
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 767
+% time elapsed: 1.45 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=766
+%%%mzn-stat: nodes=46515
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0526426
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=396732
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 766
+% time elapsed: 1.45 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=765
+%%%mzn-stat: nodes=46676
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0563477
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=398265
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 765
+% time elapsed: 1.46 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=764
+%%%mzn-stat: nodes=46831
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0599612
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=399680
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 764
+% time elapsed: 1.46 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=763
+%%%mzn-stat: nodes=46992
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0651096
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=12
+%%%mzn-stat: propagations=401088
+%%%mzn-stat: nogoods=12
+%%%mzn-stat: averageConflictSize=6.583333333333333
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 763
+% time elapsed: 1.47 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=762
+%%%mzn-stat: nodes=47166
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0689356
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=402621
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 762
+% time elapsed: 1.47 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=761
+%%%mzn-stat: nodes=47344
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0729103
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=404294
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 761
+% time elapsed: 1.47 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=760
+%%%mzn-stat: nodes=47516
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0770464
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=405902
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 760
+% time elapsed: 1.48 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=759
+%%%mzn-stat: nodes=47688
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0819158
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=407580
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 759
+% time elapsed: 1.48 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=758
+%%%mzn-stat: nodes=47847
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0853815
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=409023
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 758
+% time elapsed: 1.49 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=757
+%%%mzn-stat: nodes=47998
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0890996
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=410533
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 757
+% time elapsed: 1.49 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=756
+%%%mzn-stat: nodes=48147
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0936436
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=412016
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 756
+% time elapsed: 1.50 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=755
+%%%mzn-stat: nodes=48306
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.0985131
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=413786
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 755
+% time elapsed: 1.50 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=754
+%%%mzn-stat: nodes=48480
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1025899
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=415494
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 754
+% time elapsed: 1.51 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=747
+%%%mzn-stat: nodes=48631
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1067565
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=417213
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 747
+% time elapsed: 1.51 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=746
+%%%mzn-stat: nodes=48791
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1109745
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=13
+%%%mzn-stat: propagations=418795
+%%%mzn-stat: nogoods=13
+%%%mzn-stat: averageConflictSize=6.6923076923076925
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.538461538461538
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.615384615384615
+%%%mzn-stat-end
+t_end = 746
+% time elapsed: 1.52 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=744
+%%%mzn-stat: nodes=48956
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1154773
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=14
+%%%mzn-stat: propagations=420724
+%%%mzn-stat: nogoods=14
+%%%mzn-stat: averageConflictSize=6.642857142857143
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 744
+% time elapsed: 1.52 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=743
+%%%mzn-stat: nodes=49121
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.119551
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=14
+%%%mzn-stat: propagations=422532
+%%%mzn-stat: nogoods=14
+%%%mzn-stat: averageConflictSize=6.642857142857143
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 743
+% time elapsed: 1.53 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=742
+%%%mzn-stat: nodes=49312
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1248268
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=14
+%%%mzn-stat: propagations=424416
+%%%mzn-stat: nogoods=14
+%%%mzn-stat: averageConflictSize=6.642857142857143
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 742
+% time elapsed: 1.53 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=741
+%%%mzn-stat: nodes=49474
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1289324
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=14
+%%%mzn-stat: propagations=426155
+%%%mzn-stat: nogoods=14
+%%%mzn-stat: averageConflictSize=6.642857142857143
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 741
+% time elapsed: 1.54 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=739
+%%%mzn-stat: nodes=49652
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1329558
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=14
+%%%mzn-stat: propagations=427942
+%%%mzn-stat: nogoods=14
+%%%mzn-stat: averageConflictSize=6.642857142857143
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 739
+% time elapsed: 1.54 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=738
+%%%mzn-stat: nodes=49836
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1372174
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=14
+%%%mzn-stat: propagations=429751
+%%%mzn-stat: nogoods=14
+%%%mzn-stat: averageConflictSize=6.642857142857143
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 738
+% time elapsed: 1.55 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=736
+%%%mzn-stat: nodes=50025
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1420948
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=14
+%%%mzn-stat: propagations=431641
+%%%mzn-stat: nogoods=14
+%%%mzn-stat: averageConflictSize=6.642857142857143
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 736
+% time elapsed: 1.55 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=735
+%%%mzn-stat: nodes=50190
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1463112
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=14
+%%%mzn-stat: propagations=433412
+%%%mzn-stat: nogoods=14
+%%%mzn-stat: averageConflictSize=6.642857142857143
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 735
+% time elapsed: 1.56 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=734
+%%%mzn-stat: nodes=50375
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1505994
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=14
+%%%mzn-stat: propagations=435108
+%%%mzn-stat: nogoods=14
+%%%mzn-stat: averageConflictSize=6.642857142857143
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 734
+% time elapsed: 1.56 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=733
+%%%mzn-stat: nodes=50546
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1550537
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=14
+%%%mzn-stat: propagations=436772
+%%%mzn-stat: nogoods=14
+%%%mzn-stat: averageConflictSize=6.642857142857143
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.5
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.5
+%%%mzn-stat-end
+t_end = 733
+% time elapsed: 1.57 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=732
+%%%mzn-stat: nodes=50710
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.159768
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=438478
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 732
+% time elapsed: 1.57 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=731
+%%%mzn-stat: nodes=50890
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1642000000000001
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=440219
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 731
+% time elapsed: 1.57 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=728
+%%%mzn-stat: nodes=51065
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1687052
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=441958
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 728
+% time elapsed: 1.58 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=727
+%%%mzn-stat: nodes=51228
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1730886
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=443543
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 727
+% time elapsed: 1.58 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=726
+%%%mzn-stat: nodes=51394
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.177496
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=445220
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 726
+% time elapsed: 1.59 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=725
+%%%mzn-stat: nodes=51598
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1826429
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=447093
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 725
+% time elapsed: 1.60 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=724
+%%%mzn-stat: nodes=51776
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1874552
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=448838
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 724
+% time elapsed: 1.60 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=723
+%%%mzn-stat: nodes=51945
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1921413
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=450568
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 723
+% time elapsed: 1.61 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=722
+%%%mzn-stat: nodes=52133
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.1969923
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=452382
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 722
+% time elapsed: 1.61 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=720
+%%%mzn-stat: nodes=52298
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2015500000000001
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=454052
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 720
+% time elapsed: 1.62 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=719
+%%%mzn-stat: nodes=52482
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2061747999999999
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=455804
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 719
+% time elapsed: 1.62 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=718
+%%%mzn-stat: nodes=52633
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2099771
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=457261
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 718
+% time elapsed: 1.63 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=717
+%%%mzn-stat: nodes=52802
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2147039
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=458916
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 717
+% time elapsed: 1.63 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=716
+%%%mzn-stat: nodes=52958
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.218677
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=460435
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 716
+% time elapsed: 1.63 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=715
+%%%mzn-stat: nodes=53144
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2235643
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=462242
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 715
+% time elapsed: 1.64 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=714
+%%%mzn-stat: nodes=53285
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2278269
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=463853
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 714
+% time elapsed: 1.64 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=713
+%%%mzn-stat: nodes=53418
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2324981
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=15
+%%%mzn-stat: propagations=465425
+%%%mzn-stat: nogoods=15
+%%%mzn-stat: averageConflictSize=6.6
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=7.333333333333333
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.4
+%%%mzn-stat-end
+t_end = 713
+% time elapsed: 1.65 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=712
+%%%mzn-stat: nodes=53565
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2369164
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=467195
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 712
+% time elapsed: 1.65 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=711
+%%%mzn-stat: nodes=53714
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2411304
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=468922
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 711
+% time elapsed: 1.66 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=710
+%%%mzn-stat: nodes=53848
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2456483999999999
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=470459
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 710
+% time elapsed: 1.66 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=709
+%%%mzn-stat: nodes=53977
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2497253
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=472131
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 709
+% time elapsed: 1.67 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=707
+%%%mzn-stat: nodes=54112
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2533985
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=473728
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 707
+% time elapsed: 1.67 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=706
+%%%mzn-stat: nodes=54250
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2576666
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=475476
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 706
+% time elapsed: 1.68 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=705
+%%%mzn-stat: nodes=54387
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2614331
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=476978
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 705
+% time elapsed: 1.68 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=704
+%%%mzn-stat: nodes=54530
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2658032000000001
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=478788
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 704
+% time elapsed: 1.69 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=703
+%%%mzn-stat: nodes=54677
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2698175
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=480397
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 703
+% time elapsed: 1.69 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=702
+%%%mzn-stat: nodes=54791
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2739335999999999
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=481936
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 702
+% time elapsed: 1.70 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=701
+%%%mzn-stat: nodes=54941
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.27774
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=483514
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 701
+% time elapsed: 1.70 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=697
+%%%mzn-stat: nodes=55074
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2818886
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=485240
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 697
+% time elapsed: 1.71 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=696
+%%%mzn-stat: nodes=55221
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2858844
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=486822
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 696
+% time elapsed: 1.71 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=693
+%%%mzn-stat: nodes=55365
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2903965
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=16
+%%%mzn-stat: propagations=488571
+%%%mzn-stat: nogoods=16
+%%%mzn-stat: averageConflictSize=6.3125
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.0625
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.6875
+%%%mzn-stat-end
+t_end = 693
+% time elapsed: 1.72 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=689
+%%%mzn-stat: nodes=55493
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.294085
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=490055
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 689
+% time elapsed: 1.72 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=688
+%%%mzn-stat: nodes=55640
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.2984451
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=491769
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 688
+% time elapsed: 1.72 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=687
+%%%mzn-stat: nodes=55775
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3034784
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=493536
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 687
+% time elapsed: 1.73 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=686
+%%%mzn-stat: nodes=55911
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3079728
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=495002
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 686
+% time elapsed: 1.74 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=685
+%%%mzn-stat: nodes=56023
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3110138
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=496359
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 685
+% time elapsed: 1.74 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=684
+%%%mzn-stat: nodes=56125
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3138201999999999
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=497646
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 684
+% time elapsed: 1.74 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=680
+%%%mzn-stat: nodes=56237
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3170877
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=499069
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 680
+% time elapsed: 1.75 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=679
+%%%mzn-stat: nodes=56345
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3201654
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=500382
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 679
+% time elapsed: 1.75 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=678
+%%%mzn-stat: nodes=56448
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3231846
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=501657
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 678
+% time elapsed: 1.75 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=677
+%%%mzn-stat: nodes=56588
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3272628
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=503327
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 677
+% time elapsed: 1.76 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=676
+%%%mzn-stat: nodes=56695
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3302235
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=504569
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 676
+% time elapsed: 1.76 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=675
+%%%mzn-stat: nodes=56812
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3335938
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=505912
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 675
+% time elapsed: 1.76 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=673
+%%%mzn-stat: nodes=56936
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.337248
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=507417
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 673
+% time elapsed: 1.77 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=672
+%%%mzn-stat: nodes=57051
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3405350999999999
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=508784
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 672
+% time elapsed: 1.77 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=671
+%%%mzn-stat: nodes=57173
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3439456
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=510207
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 671
+% time elapsed: 1.78 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=670
+%%%mzn-stat: nodes=57280
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3473391000000001
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=511540
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 670
+% time elapsed: 1.78 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=669
+%%%mzn-stat: nodes=57386
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3507269
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=17
+%%%mzn-stat: propagations=512882
+%%%mzn-stat: nogoods=17
+%%%mzn-stat: averageConflictSize=6.823529411764706
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=8.588235294117647
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.764705882352941
+%%%mzn-stat-end
+t_end = 669
+% time elapsed: 1.78 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=668
+%%%mzn-stat: nodes=57505
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3545256
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=19
+%%%mzn-stat: propagations=514308
+%%%mzn-stat: nogoods=19
+%%%mzn-stat: averageConflictSize=6.421052631578948
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=9.736842105263158
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=7.052631578947368
+%%%mzn-stat-end
+t_end = 668
+% time elapsed: 1.79 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=667
+%%%mzn-stat: nodes=57627
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3584279000000001
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=19
+%%%mzn-stat: propagations=515784
+%%%mzn-stat: nogoods=19
+%%%mzn-stat: averageConflictSize=6.421052631578948
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=9.736842105263158
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=7.052631578947368
+%%%mzn-stat-end
+t_end = 667
+% time elapsed: 1.79 s
+----------
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=666
+%%%mzn-stat: nodes=57744
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3625466
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=19
+%%%mzn-stat: propagations=517325
+%%%mzn-stat: nogoods=19
+%%%mzn-stat: averageConflictSize=6.421052631578948
+%%%mzn-stat: numUnitNogoodsLearned=0
+%%%mzn-stat: averageLearnedNogoodLength=9.736842105263158
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=7.052631578947368
+%%%mzn-stat-end
+t_end = 666
+% time elapsed: 1.80 s
+----------
+==========
+% time elapsed: 1.80 s
+%%%mzn-stat: initTime=0.0101516
+%%%mzn-stat: objective=666
+%%%mzn-stat: nodes=57744
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=300
+%%%mzn-stat: solveTime=1.3626631
+%%%mzn-stat: variables=52
+%%%mzn-stat: propagators=66
+%%%mzn-stat: failures=20
+%%%mzn-stat: propagations=517409
+%%%mzn-stat: nogoods=20
+%%%mzn-stat: averageConflictSize=6.2
+%%%mzn-stat: numUnitNogoodsLearned=1
+%%%mzn-stat: averageLearnedNogoodLength=9.3
+%%%mzn-stat: averageBacktrackAmount=0
+%%%mzn-stat: averageLbd=6.75
+%%%mzn-stat-end

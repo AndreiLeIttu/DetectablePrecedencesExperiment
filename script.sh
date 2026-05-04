@@ -9,7 +9,7 @@ fi
 OUTPUT_DIR="$1"
 MODEL_FILE="jobshop5.mzn"
 INSTANCE_DIR="instances"
-MZN_TIMEOUT="1200000"  # 20 minutes in seconds
+MZN_TIMEOUT="300000"  # 5 minutes in seconds
 
 # Ensure model file exists
 if [ ! -f "$MODEL_FILE" ]; then
@@ -33,7 +33,7 @@ for DZN_FILE in "$INSTANCE_DIR"/*.dzn; do
 
     echo "Running $DZN_FILE..."
 
-    minizinc -a -s -f --output-time -t "$MZN_TIMEOUT" -o "$OUTPUT_FILE" --solver Pumpkin "$MODEL_FILE" "$DZN_FILE" 
+    minizinc -a -s -f --output-time -t "$MZN_TIMEOUT" -o "$OUTPUT_FILE" --solver pumpkin -I "../Pumpkin/minizinc/lib" "$MODEL_FILE" "$DZN_FILE" 
 
     echo "Finished $DZN_FILE"
 done

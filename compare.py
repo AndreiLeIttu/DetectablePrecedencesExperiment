@@ -30,13 +30,13 @@ def get_results(lines):
 
         if "t_end" in line[0]:
             t_end = line[1][1:] + "*"
-        elif "%%%mzn-stat: engineStatisticsNumConflicts" in line[0]:
+        elif "%%%mzn-stat: failures" in line[0]:
             conflicts_last = conflicts
             conflicts = line[1]
-        elif "%%%mzn-stat: learnedClauseStatisticsAverageLbd" in line[0]:
+        elif "%%%mzn-stat: averageLbd" in line[0]:
             lbd_last = lbd
             lbd = line[1]
-        elif "%%%mzn-stat: learnedClauseStatisticsAverageLearnedClauseLength" in line[0]:
+        elif "%%%mzn-stat: averageLearnedNogoodLength" in line[0]:
             lcl_last = lcl
             lcl = line[1]
         elif "time elapsed" in line[0]:
@@ -51,7 +51,7 @@ def get_results(lines):
 
     return t_end, conflicts, lbd,lcl, time, hm
 
-for folder in os.listdir("./output3"):
+for folder in os.listdir("./myoutputs"):
     types.append(folder)
 
     # this is to create the files that will be uploaded
@@ -60,9 +60,9 @@ for folder in os.listdir("./output3"):
     #
     # feel free to change it :D
     if files is None:
-        files = set(os.listdir("./output3/" + folder))
+        files = set(os.listdir("./myoutputs/" + folder))
     else:
-        files = files.intersection(os.listdir("./output3/" + folder))
+        files = files.intersection(os.listdir("./myoutputs/" + folder))
 
 if files == None:
     print("Nothing has been run yet")
@@ -73,7 +73,7 @@ for f in sorted(files):
     print("t_end, #conflicts, lbd, lcl, time")
     solution_dicts = {}
     for type in types:
-        solution = open(f"./output3/{type}/{f}")
+        solution = open(f"./myoutputs/{type}/{f}")
 
         res = get_results(solution.read().split("\n"))
         print(f"{type}: {res[:-1]}")
